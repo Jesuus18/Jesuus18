@@ -30,7 +30,7 @@ Creo software con IA que funciona en producción. Como desarrollador independien
 
 También construyo agentes de IA. En Intelidatia, que cofundé, los conecté con herramientas para consultar información y ejecutar acciones, usando Hermes Agent. Por mi cuenta desarrollo un sistema multiagente que uso como asistente personal.
 
-Lo compagino con el Máster en Big Data e Inteligencia Artificial de Tajamar, en Madrid. Quiero dedicarme a la ingeniería de IA: conectar modelos, datos y software para resolver problemas reales.
+Lo compagino con el Máster en Big Data e Inteligencia Artificial de Tajamar, en Madrid, y con la especialización en Deep Learning de DeepLearning.AI. Quiero dedicarme a la ingeniería de IA: conectar modelos, datos y software para resolver problemas reales.
 
 ## CRM con IA para LuzSimple
 
@@ -139,7 +139,7 @@ También he trabajado con HTML, CSS, Svelte, OutSystems, Java y Kotlin.
 - [Azure Databricks Data Engineer Associate (DP-750)](https://learn.microsoft.com/api/credentials/share/es-es/JesusMartnez-1997/39F64B7DA1826018?sharingId=6A0A2FA5BF822A3F). Microsoft, diciembre de 2026.
 - [SQL AI Developer Associate (DP-800)](https://learn.microsoft.com/api/credentials/share/es-es/JesusMartnez-1997/AE3F98F30692E817?sharingId=6A0A2FA5BF822A3F). Microsoft, octubre de 2026.
 - [Google AI Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/certificate/PLGAD6Q5A1KP). Google, 2026.
-- En curso: Deep Learning Specialization de DeepLearning.AI, en el último de sus cinco cursos.
+- [Deep Learning Specialization](https://www.coursera.org/specializations/deep-learning). DeepLearning.AI, en curso: estoy en el último de sus cinco cursos. Redes neuronales, visión artificial y procesamiento del lenguaje.
 
 ## Trayectoria
 
