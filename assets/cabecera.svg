@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="188" viewBox="0 0 854 188">
+  <style>
+    text{fill:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;animation:entrada 1.2s ease-in-out forwards}
+    .nombre{font-size:48px;font-weight:700}
+    .lema{font-size:18px;font-weight:500}
+    .quieta{display:none}
+    @keyframes entrada{from{opacity:0}to{opacity:1}}
+    @media (prefers-reduced-motion:reduce){text{animation:none}.ola{display:none}.quieta{display:inline}}
+  </style>
+  <defs>
+    <linearGradient id="fondo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/><stop offset="50%" stop-color="#1E3A8A"/><stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <g class="ola" fill="#0D1117">
+    <path d="">
+      <animate attributeName="d" dur="20s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcMode="spline" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="0s" values="M0 0L0 130Q213.5 170 427 140T854 165L854 0Z;M0 0L0 155Q213.5 170 427 150T854 140L854 0Z;M0 0L0 175Q213.5 145 427 175T854 140L854 0Z;M0 0L0 130Q213.5 170 427 140T854 165L854 0Z"/>
+    </path>
+    <path d="">
+      <animate attributeName="d" dur="20s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcMode="spline" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="-10s" values="M0 0L0 145Q213.5 190 427 160T854 170L854 0Z;M0 0L0 160Q213.5 130 427 130T854 150L854 0Z;M0 0L0 155Q213.5 135 427 160T854 175L854 0Z;M0 0L0 145Q213.5 190 427 160T854 170L854 0Z"/>
+    </path>
+  </g>
+  <g class="ola" fill="url(#fondo)">
+    <path d="" opacity="0.4">
+      <animate attributeName="d" dur="20s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcMode="spline" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="0s" values="M0 0L0 130Q213.5 170 427 140T854 165L854 0Z;M0 0L0 155Q213.5 170 427 150T854 140L854 0Z;M0 0L0 175Q213.5 145 427 175T854 140L854 0Z;M0 0L0 130Q213.5 170 427 140T854 165L854 0Z"/>
+    </path>
+    <path d="" opacity="0.4">
+      <animate attributeName="d" dur="20s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcMode="spline" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="-10s" values="M0 0L0 145Q213.5 190 427 160T854 170L854 0Z;M0 0L0 160Q213.5 130 427 130T854 150L854 0Z;M0 0L0 155Q213.5 135 427 160T854 175L854 0Z;M0 0L0 145Q213.5 190 427 160T854 170L854 0Z"/>
+    </path>
+  </g>
+  <g class="quieta" fill="#0D1117">
+    <path d="M0 0L0 130Q213.5 170 427 140T854 165L854 0Z"/>
+    <path d="M0 0L0 155Q213.5 135 427 160T854 175L854 0Z"/>
+  </g>
+  <g class="quieta" fill="url(#fondo)">
+    <path opacity="0.4" d="M0 0L0 130Q213.5 170 427 140T854 165L854 0Z"/>
+    <path opacity="0.4" d="M0 0L0 155Q213.5 135 427 160T854 175L854 0Z"/>
+  </g>
+  <text class="nombre" text-anchor="middle" dominant-baseline="middle" x="50%" y="75.6">Jesús Martínez</text>
+  <text class="lema" text-anchor="middle" dominant-baseline="middle" x="50%" y="121.8">Software · IA generativa · Agentes de IA</text>
+</svg>

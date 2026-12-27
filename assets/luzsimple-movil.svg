@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="536" viewBox="0 0 300 536">
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;font-size:13px;fill:#B8C4DA}
+    .paso{font-size:15.5px;font-weight:600;fill:#F8FAFC}
+    @media (prefers-reduced-motion:reduce){.pulso{display:none}}
+  </style>
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F172A"/><stop offset="1" stop-color="#15275C"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="299" height="535" rx="6" fill="url(#fondo)" stroke="#1E3A8A"/>
+  <g fill="none" stroke="#4A669E" stroke-width="3">
+    <path d="M22 32V446"/>
+    <path d="M46 246V384C46 420 22 410 22 440"/>
+  </g>
+  <g class="pulso" fill="#fff">
+    <circle r="3.5"><animateMotion dur="7s" repeatCount="indefinite" path="M22 32V446"/></circle>
+    <circle r="3.5"><animateMotion dur="7s" begin="-3.5s" repeatCount="indefinite" path="M46 246V384C46 420 22 410 22 446"/></circle>
+  </g>
+  <g stroke="#0F172A" stroke-width="3">
+    <circle cx="22" cy="32" r="8" fill="#7F95C2"/>
+    <circle cx="22" cy="96" r="10" fill="#22D3EE"/>
+    <circle cx="22" cy="160" r="10" fill="#fff"/>
+    <circle cx="46" cy="246" r="8" fill="#7F95C2"/>
+    <circle cx="46" cy="310" r="10" fill="#22D3EE"/>
+    <circle cx="46" cy="374" r="10" fill="#fff"/>
+    <circle cx="22" cy="446" r="10" fill="#fff"/>
+  </g>
+  <text class="paso" x="68" y="34">Factura</text>
+  <text x="68" y="53">PDF o foto</text>
+  <text class="paso" x="68" y="98">Un modelo la lee</text>
+  <text x="68" y="117">y cita el texto de cada dato</text>
+  <text class="paso" x="68" y="162">El código la comprueba</text>
+  <text x="68" y="181">NIF, CUPS, líneas y total</text>
+  <text x="68" y="199">si no cuadra, pregunta</text>
+  <text class="paso" x="68" y="248">Tarifas</text>
+  <text x="68" y="267">de más de veinte comercializadoras</text>
+  <text class="paso" x="68" y="312">Dos modelos las leen</text>
+  <text x="68" y="331">de proveedores distintos</text>
+  <text class="paso" x="68" y="376">Se comparan las lecturas</text>
+  <text x="68" y="395">si difieren, lee un tercero</text>
+  <text class="paso" x="68" y="448">Oferta</text>
+  <text x="68" y="467">con el ahorro y su PDF</text>
+  <circle cx="74" cy="506" r="6" fill="#22D3EE"/>
+  <text x="88" y="511">modelo de IA</text>
+  <circle cx="190" cy="506" r="6" fill="#fff"/>
+  <text x="204" y="511">código</text>
+</svg>

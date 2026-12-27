@@ -1,98 +1,118 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=210&section=header&text=Jes%C3%BAs%20Mart%C3%ADnez&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=Software%20%C2%B7%20IA%20generativa%20%C2%B7%20Agentes%20de%20IA&descSize=18&descAlignY=58" alt="Jesús Martínez — Desarrollo de software, IA generativa y agentes de IA" width="100%" />
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/cabecera-movil.svg">
+    <img src="assets/cabecera.svg" alt="Jesús Martínez. Software, IA generativa y agentes de IA" width="100%">
+  </picture>
 </p>
 
-<h3 align="center">Cofundador de Intelidatia · Desarrollador Full Stack</h3>
+<h3 align="center">Desarrollador de software e IA</h3>
 
 <p align="center">
-  Software a medida para la operativa de cada negocio.
+  LLM en producción, agentes de IA y software a medida para empresas.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jesus-martinezz/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="Visita mi perfil de LinkedIn" />
-  </a>
-  <a href="mailto:correodejesuss@gmail.com">
-    <img src="https://img.shields.io/badge/Contacto-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Escríbeme a correodejesuss@gmail.com" />
-  </a>
+  <a href="https://jesusmartinez.dev"><img src="assets/insignias/portfolio.svg" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/jesus-martinezz/"><img src="assets/insignias/linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://jesusmartinez.dev/documents/jesus-martinez-cv.pdf"><img src="assets/insignias/cv.svg" alt="Currículum en PDF"></a>
+  <a href="mailto:correodejesuss@gmail.com"><img src="assets/insignias/correo.svg" alt="Correo"></a>
 </p>
 
----
+<p align="center">
+  <b>Busco empleo en IA a jornada completa desde julio de 2027.</b><br>
+  Mientras tanto, acepto proyectos a medida.<br>
+  <a href="https://jesusmartinez.dev/en">Portfolio in English</a>
+</p>
 
 ## Sobre mí
 
-Soy **Jesús Martínez**, desarrollador de software y **cofundador de [Intelidatia](https://intelidatia.com)**. En nuestro proyecto combinamos desarrollo e integraciones para construir sistemas adaptados a la forma en que trabaja cada negocio.
+Creo software con IA que funciona en producción. Como desarrollador independiente, llevo el CRM con IA de LuzSimple, una asesoría energética: su equipo lo usa a diario para comparar facturas y mantener al día los precios de más de veinte comercializadoras.
 
-Mi recorrido combina **soporte técnico, desarrollo de aplicaciones y frontend**. Me interesa entender cómo se trabaja, detectar tareas que pueden simplificarse y convertir esas necesidades en software útil.
+También construyo agentes de IA. En Intelidatia, que cofundé, integré agentes basados en LLM con Hermes Agent y herramientas para consultar información y ejecutar acciones. Por mi cuenta desarrollo un sistema multiagente que uso como asistente personal.
+
+Lo compagino con el Máster en Big Data e Inteligencia Artificial de Tajamar, en Madrid. Quiero seguir creciendo en ingeniería de IA, conectando modelos, datos y software para construir soluciones útiles.
+
+## CRM con IA para LuzSimple
+
+En este CRM la IA no trabaja sola: los modelos leen los documentos y el código comprueba cada cifra antes de calcular una oferta.
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 1100px)" srcset="assets/luzsimple-movil.svg">
+    <img src="assets/luzsimple.svg" alt="Dos procesos que terminan en la oferta. La factura la lee un modelo, que cita el texto de cada dato, y el código comprueba NIF, CUPS, líneas y total; si no cuadra, pregunta. Las tarifas las leen dos modelos de proveedores distintos y, si difieren, lee un tercero.">
+  </picture>
+</p>
+
+- **Pruebas con casos reales.** Cada cambio del comparador se valida con un banco de facturas reales anonimizadas antes de publicarlo.
+- **Permisos por cartera.** Se aplican en la base de datos, con seguridad a nivel de fila.
+- **Agentes.** Diez agentes de IA especializados (redes sociales, mercado, documentación, renovaciones...), con supervisión humana. Los estoy integrando por partes, con modelos donde aportan y reglas donde basta el código.
+- **Tecnología.** TypeScript, React, Node.js (Fastify), Supabase/PostgreSQL, Vercel y modelos de Anthropic, Google y OpenAI.
+
+## Más proyectos
+
+| Proyecto | Qué hace |
+| :--- | :--- |
+| [Clubes deportivos](https://jesusmartinez.dev/es/work/clubes) | Socios, cuotas, carnets con QR y control de acceso desde el móvil, en tres clubes. Hecho en equipo, en Intelidatia. |
+| [Astuto Boats](https://jesusmartinez.dev/es/work/astuto) | Web náutica con catálogo, configurador guiado y pedido por WhatsApp. Hecha en equipo. |
+| [Web de LuzSimple](https://jesusmartinez.dev/es/work/luzsimple) | Web de captación que lleva cada consulta a WhatsApp, sin formularios ni datos almacenados. |
+
+El código de estos proyectos es privado. En [mi portfolio](https://jesusmartinez.dev/es/work) explico qué resuelve y cómo funciona cada uno.
+
+## Tecnologías
+
+**En proyectos de cliente**
+
+![TypeScript](assets/insignias/typescript.svg)
+![JavaScript](assets/insignias/javascript.svg)
+![React](assets/insignias/react.svg)
+![Next.js](assets/insignias/nextjs.svg)
+![Node.js](assets/insignias/nodejs.svg)
+![PostgreSQL](assets/insignias/postgresql.svg)
+![Supabase](assets/insignias/supabase.svg)
+![Vercel](assets/insignias/vercel.svg)
+![Linux](assets/insignias/linux.svg)
+
+**Modelos y agentes**
+
+![IA generativa](assets/insignias/ia-generativa.svg)
+![LLM](assets/insignias/llm.svg)
+![Agentes de IA](assets/insignias/agentes-de-ia.svg)
+![Hermes Agent](assets/insignias/hermes-agent.svg)
+![Claude](assets/insignias/claude.svg)
+![Gemini](assets/insignias/gemini.svg)
+![OpenAI](assets/insignias/openai.svg)
+
+**Datos e IA, en mi formación**
+
+![Python](assets/insignias/python.svg)
+![SQL](assets/insignias/sql.svg)
+![Microsoft Azure](assets/insignias/azure.svg)
+![Databricks](assets/insignias/databricks.svg)
+![Scala](assets/insignias/scala.svg)
+![TensorFlow](assets/insignias/tensorflow.svg)
+
+También he trabajado con HTML, CSS, Svelte, OutSystems, Java y Kotlin.
+
+## Formación y certificaciones
+
+**Máster en Big Data e Inteligencia Artificial**, Tajamar, en colaboración con Microsoft. En curso, hasta junio de 2027.
+
+| Certificación | Emisor y fecha |
+| :--- | :--- |
+| [Azure Databricks Data Engineer Associate (DP-750)](https://learn.microsoft.com/api/credentials/share/es-es/JesusMartnez-1997/39F64B7DA1826018?sharingId=6A0A2FA5BF822A3F) | Microsoft, diciembre de 2026 |
+| [SQL AI Developer Associate (DP-800)](https://learn.microsoft.com/api/credentials/share/es-es/JesusMartnez-1997/AE3F98F30692E817?sharingId=6A0A2FA5BF822A3F) | Microsoft, octubre de 2026 |
+| [Google AI Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/certificate/PLGAD6Q5A1KP) | Google, 2026 |
+
+También curso la Deep Learning Specialization de DeepLearning.AI (redes neuronales, visión artificial y modelos de secuencias) y estoy en el último de sus cinco cursos.
+
+Antes estudié Desarrollo de Aplicaciones Multiplataforma (IES Azarquiel, 2024-2026) y Sistemas Microinformáticos y Redes (IES Aldebarán, 2022-2024).
 
 ## Experiencia
 
-| Empresa | Rol | Periodo |
-| :--- | :--- | :--- |
-| **[Intelidatia](https://intelidatia.com)** | Cofundador | Feb. 2026 – actualidad |
-| **Product Hackers** | Desarrollo frontend · Prácticas | Mar.–may. 2026 |
-| **Kanzan Tech** | Desarrollo con OutSystems · Prácticas | May. 2025 |
-| **Pueblanet** | Técnico informático · Prácticas | Abr.–jun. 2024 |
-
-## Tecnologías e intereses
-
-Tecnologías presentes en mi formación y mis prácticas, junto con las líneas de IA en las que quiero profundizar.
-
-### Desarrollo web
-
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" alt="Svelte" />
-</p>
-
-### Programación y datos
-
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/SQL-0F766E?style=for-the-badge" alt="SQL" />
-</p>
-
-### Herramientas y plataformas
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/OutSystems-E2231A?style=for-the-badge" alt="OutSystems" />
-</p>
-
-### Inteligencia artificial y agentes
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/IA_generativa-7C3AED?style=for-the-badge" alt="Inteligencia artificial generativa" />
-  <img src="https://img.shields.io/badge/Agentes_de_IA-2563EB?style=for-the-badge" alt="Agentes de IA" />
-  <img src="https://img.shields.io/badge/Hermes_Agent-0891B2?style=for-the-badge" alt="Hermes Agent" />
-</p>
-
-Me interesa conectar **Python, la IA generativa y los agentes de IA** con aplicaciones y procesos de negocio, y profundizar en herramientas como **Hermes Agent**.
-
-## Formación actual
-
-**Máster en Big Data e Inteligencia Artificial**  
-Tajamar · Madrid · **En curso**  
-Septiembre de 2026 – junio de 2027 (finalización prevista).
-
-Formación presencial en colaboración con **Microsoft**, con contenidos de Big Data e inteligencia artificial tradicional y generativa.
-
-## Conectemos
-
-Me interesa conocer a personas y equipos que conecten el desarrollo de software y la inteligencia artificial con necesidades reales de negocio.
-
-**LinkedIn:** [Jesús Martínez](https://www.linkedin.com/in/jesus-martinezz/)  
-**Intelidatia:** [intelidatia.com](https://intelidatia.com)  
-**Correo:** [correodejesuss@gmail.com](mailto:correodejesuss@gmail.com)
-
----
-
-<p align="center">
-  <b>Aprender, construir y seguir mejorando.</b>
-</p>
+| Periodo | Puesto |
+| :--- | :--- |
+| Desde ago. 2026 | **LuzSimple.** Desarrollador de software e IA |
+| Feb.-dic. 2026 | **Intelidatia.** Cofundador y desarrollador de software e IA |
+| Mar.-may. 2026 | **Product Hackers.** Desarrollo frontend, prácticas |
+| May. 2025 | **Kanzan Tech.** Desarrollo con OutSystems, prácticas |
+| Abr.-jun. 2024 | **Pueblanet.** Técnico informático, prácticas |
