@@ -26,7 +26,7 @@
 
 ## Sobre mí
 
-Creo software con IA que funciona en producción. Como desarrollador independiente, llevo el CRM con IA de LuzSimple, una asesoría energética que lo usa a diario.
+**He creado el CRM con IA que LuzSimple, una asesoría energética, usa a diario.** Lo llevo como desarrollador independiente y sigo ampliándolo.
 
 También construyo agentes de IA. En Intelidatia, que cofundé, los conecté con herramientas para consultar información y ejecutar acciones, usando Hermes Agent. Por mi cuenta desarrollo un sistema multiagente que uso como asistente personal.
 
@@ -34,7 +34,7 @@ Lo compagino con el Máster en Big Data e Inteligencia Artificial de Tajamar, en
 
 ## CRM con IA para LuzSimple
 
-El equipo de LuzSimple lo usa para comparar facturas y mantener al día los precios de más de veinte comercializadoras. La IA no trabaja sola: los modelos leen los documentos y el código comprueba cada cifra antes de calcular una oferta.
+Lo he creado yo. El equipo de LuzSimple lo usa para comparar facturas y mantener al día los precios de más de veinte comercializadoras. La IA no trabaja sola: los modelos leen los documentos y el código comprueba cada cifra antes de calcular una oferta.
 
 <p align="center">
   <picture>
