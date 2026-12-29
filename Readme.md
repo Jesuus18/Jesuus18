@@ -136,6 +136,7 @@ También he trabajado con HTML, CSS, Svelte, OutSystems, Java y Kotlin.
 
 ## Certificaciones
 
+- [Fabric Data Engineer Associate (DP-700)](https://learn.microsoft.com/api/credentials/share/es-es/JesusMartnez-1997/A669B510460E306F?sharingId=6A0A2FA5BF822A3F). Microsoft, diciembre de 2026.
 - [Azure Databricks Data Engineer Associate (DP-750)](https://learn.microsoft.com/api/credentials/share/es-es/JesusMartnez-1997/39F64B7DA1826018?sharingId=6A0A2FA5BF822A3F). Microsoft, diciembre de 2026.
 - [SQL AI Developer Associate (DP-800)](https://learn.microsoft.com/api/credentials/share/es-es/JesusMartnez-1997/AE3F98F30692E817?sharingId=6A0A2FA5BF822A3F). Microsoft, octubre de 2026.
 - [Google AI Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/certificate/PLGAD6Q5A1KP). Google, 2026.
